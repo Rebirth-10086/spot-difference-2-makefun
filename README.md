@@ -1,8 +1,8 @@
 # LOOPBACK
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-ff5d73)](https://make.fun/bounty/best-spot-the-difference-game-20261216-0400)
-[![license](https://img.shields.io/badge/license-MIT-5dff9d)](LICENSE)
-[![offline](https://img.shields.io/badge/offline-no_network-ffd76b)](#play)
+[![make.fun · best-spot-the-difference-game-20261216-0400](https://make.fun/badge/best-spot-the-difference-game-20261216-0400.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261216-0400?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261216-0400)
+[![rank](https://make.fun/badge/best-spot-the-difference-game-20261216-0400/Rebirth-10086/spot-difference-2-makefun/rank.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261216-0400/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261216-0400)
+[![reward](https://make.fun/badge/best-spot-the-difference-game-20261216-0400/Rebirth-10086/spot-difference-2-makefun/reward.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261216-0400?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261216-0400)
 
 **The room replays every 12 seconds.** Left panel: a frozen snapshot. Right panel: the same room, live and animated — rain on the window, candle flicker, fairy lights, swaying props. Planted changes hide in the legitimate motion. Spot them all before the loop resets and the alarm trips.
 
